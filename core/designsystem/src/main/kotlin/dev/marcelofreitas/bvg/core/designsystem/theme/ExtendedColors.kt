@@ -11,6 +11,7 @@ data class ExtendedColors(
     val hero: Color,
     /** Secondary text on [hero]. */
     val onHeroVariant: Color,
+    val onHeroLive: Color,
     /** Live dot, "On time". */
     val live: Color,
     /** "+3" delay chip, offline banner. */
@@ -21,6 +22,7 @@ data class ExtendedColors(
 internal val LightExtendedColors = ExtendedColors(
     hero = Color(0xFF161A2C),
     onHeroVariant = Color(0xFFC4C8D8),
+    onHeroLive = Color(0xFF5BD69A),
     live = Color(0xFF0E7A4F),
     delayContainer = Color(0xFFFFE7C2),
     onDelayContainer = Color(0xFF7A4300),
@@ -29,6 +31,7 @@ internal val LightExtendedColors = ExtendedColors(
 internal val DarkExtendedColors = ExtendedColors(
     hero = Color(0xFF1F2540),
     onHeroVariant = Color(0xFFC4C8D8),
+    onHeroLive = Color(0xFF5BD69A),
     live = Color(0xFF5BD69A),
     delayContainer = Color(0xFF4A2E00),
     onDelayContainer = Color(0xFFFFD597),
