@@ -90,15 +90,33 @@ private fun DepartureGroupPreview() {
                 title = "U-Bahn",
                 detail = "Platforms 1–3",
                 departures = listOf(
-                    DepartureUi("U5", "Hönow", "2", LocalTime.of(12, 33), DepartureStatus.OnTime(3)),
-                    DepartureUi("U8", "Wittenau", "3", LocalTime.of(12, 40), DepartureStatus.OnTime(10)),
+                    DepartureUi(
+                        "U5",
+                        "Hönow",
+                        "2",
+                        LocalTime.of(12, 33),
+                        DepartureStatus.OnTime(3)
+                    ),
+                    DepartureUi(
+                        "U8",
+                        "Wittenau",
+                        "3",
+                        LocalTime.of(12, 40),
+                        DepartureStatus.OnTime(10)
+                    ),
                 ),
                 onDepartureClick = {},
             )
             DepartureGroup(
                 title = "Tram",
                 departures = listOf(
-                    DepartureUi("M4", "S Hackescher Markt", null, LocalTime.of(12, 36), DepartureStatus.Delayed(6, 2)),
+                    DepartureUi(
+                        "M4",
+                        "S Hackescher Markt",
+                        null,
+                        LocalTime.of(12, 36),
+                        DepartureStatus.Delayed(6, 2)
+                    ),
                 ),
                 onDepartureClick = {},
             )
@@ -119,8 +137,20 @@ private fun DepartureGroupDarkPreview() {
                 title = "S-Bahn",
                 detail = "Platforms 4–5",
                 departures = listOf(
-                    DepartureUi("S7", "Potsdam Hbf", "4", LocalTime.of(12, 35), DepartureStatus.Delayed(8, 3)),
-                    DepartureUi("S5", "Strausberg Nord", "5", LocalTime.of(12, 44), DepartureStatus.Cancelled),
+                    DepartureUi(
+                        "S7",
+                        "Potsdam Hbf",
+                        "4",
+                        LocalTime.of(12, 35),
+                        DepartureStatus.Delayed(8, 3)
+                    ),
+                    DepartureUi(
+                        "S5",
+                        "Strausberg Nord",
+                        "5",
+                        LocalTime.of(12, 44),
+                        DepartureStatus.Cancelled
+                    ),
                 ),
                 onDepartureClick = {},
             )
